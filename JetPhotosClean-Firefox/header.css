@@ -1,0 +1,12 @@
+aside[aria-label="Advertisement"].sticky.top-0.bg-black {
+  display: none !important;
+}
+
+/* Override the inline offset even when the site recalculates it. */
+:root {
+  --top-ad-offset: 0px !important;
+}
+
+header.min-h-header > .fixed.top-header-offset {
+  top: 0 !important;
+}

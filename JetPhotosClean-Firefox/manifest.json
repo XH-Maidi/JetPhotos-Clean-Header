@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "JetPhotos Clean Header",
+  "version": "1.0.0",
+  "description": "Hide the JetPhotos top advertising strip and move the navigation bar to the top.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.jetphotos.com/*",
+        "https://jetphotos.com/*"
+      ],
+      "css": [
+        "header.css"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "jetphotos-clean-header@joe.invalid",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
